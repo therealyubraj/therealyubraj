@@ -14,7 +14,7 @@ Curious person trying to understand as much as possible.
 #### Looking for
 
 - Werkstudent software development roles in Germany
-- Can speak B1 level german
+- Can speak C1 level german
 
 #### Strongest Skills
 
