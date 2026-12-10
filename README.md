@@ -11,11 +11,6 @@ Curious person trying to understand as much as possible.
 [![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:therealyubraj@gmail.com)
 [![Portfolio](https://img.shields.io/badge/Portfolio-111827?style=flat-square&logo=githubpages&logoColor=white)](https://yubrajdhakal.com.np)
 
-#### Looking for
-
-- Werkstudent software development roles in Germany
-- Can speak C1 level german
-
 #### Strongest Skills
 
 ![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=flat-square&logo=javascript&logoColor=F7DF1E)
